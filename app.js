@@ -81,15 +81,6 @@ const projects = [
     status: "View source",
   },
   {
-    name: "Codex 续跑",
-    emoji: "↳",
-    url: "https://codex-queue.jas0n.cc.cd/",
-    source: "Personal tool · Google Access",
-    repo: "",
-    description: "发送 Codex 会话消息，查看额度与任务队列。仅限授权账号。",
-    status: "Sign in",
-  },
-  {
     name: "Swipe Novel",
     emoji: "↗",
     url: "https://swipe-novel.pages.dev/",
